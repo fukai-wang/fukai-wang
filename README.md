@@ -1,6 +1,6 @@
 ## Fukai Wang
 
-**Meituan** · Transactions
+**Meituan** · Software Engineer, Transaction Systems
 
 ### Education
 
